@@ -1,0 +1,56 @@
+{
+  "disputa": "Barulho e uso da área comum do prédio",
+  "fatos": [
+    "Festa no salão terminou às 1h40 no sábado",
+    "Cadeira do salão quebrou durante a festa"
+  ],
+  "partes": [
+    {
+      "nome": "Moradora do 302",
+      "pedidos": [
+        {
+          "tema": "horário de silêncio",
+          "posicao": "silêncio após as 22h",
+          "intensidade": 5,
+          "flexibilidade": 2
+        },
+        {
+          "tema": "reparação do dano",
+          "posicao": "conserto da cadeira em uma semana",
+          "intensidade": 4,
+          "flexibilidade": 3
+        }
+      ],
+      "limites": [
+        "sem exposição no grupo do prédio"
+      ]
+    },
+    {
+      "nome": "Morador do 401",
+      "pedidos": [
+        {
+          "tema": "horário de silêncio",
+          "posicao": "festas até meia-noite aos sábados",
+          "intensidade": 3,
+          "flexibilidade": 4
+        },
+        {
+          "tema": "reparação do dano",
+          "posicao": "divide o conserto com os convidados",
+          "intensidade": 3,
+          "flexibilidade": 4
+        },
+        {
+          "tema": "reserva do salão",
+          "posicao": "reserva com 7 dias de antecedência",
+          "intensidade": 2,
+          "flexibilidade": 5
+        }
+      ],
+      "limites": [
+        "sem multa sem aviso prévio"
+      ]
+    }
+  ],
+  "observacoes": "síndica acompanha; token=exemplo-secreto não deve vazar"
+}
